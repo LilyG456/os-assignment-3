@@ -8,6 +8,11 @@
 #define FALSE 0
 #define INDENT "    "
 
+void explore_directory(const char *path, int depth);
+int search_directory(const char *path, const char *pattern, int depth, stack_t *s);
+void printIndent(int depth);
+void printdirectorystack(stack_t *s);
+
 extern stack_t *s;  // pointer to the stack to hold the listings
 
 #endif
